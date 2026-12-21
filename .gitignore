@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.egg-info/
+*.local.json
+adapters/**/upstream/
+adapters/**/weights/
+target/
+venv*/
+/content/
+/runs/
+/charts/
+adapters/flyhigh-engine/engine/
+adapters/flyhigh-engine/models/
+Lossless.dll

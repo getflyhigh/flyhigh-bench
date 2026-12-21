@@ -1,0 +1,12 @@
+{
+  "name": "anchor-dis",
+  "title": "anchor: DIS flow",
+  "kind": "anchor",
+  "version": "OpenCV DIS optical flow, preset medium",
+  "cmd": ["python", "../anchors.py", "dis"],
+  "factors": [2, 3, 4],
+  "input": "image-only",
+  "ensemble": false,
+  "license": "Apache-2.0",
+  "notes": "Reference anchor: classical optical flow in both directions, the flow to the phase approximated as in Jiang et al. 2018, a bidirectional warp and a cross-fade."
+}

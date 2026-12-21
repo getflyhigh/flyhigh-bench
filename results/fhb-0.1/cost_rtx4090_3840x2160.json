@@ -1,0 +1,1007 @@
+{
+ "env": {
+  "gpu": "NVIDIA GeForce RTX 4090, driver 580.159.03"
+ },
+ "kind": "source",
+ "clip": "public/uvg_jockey_000",
+ "width": 3840,
+ "height": 2160,
+ "frames": 2000,
+ "processes": [
+  1,
+  2,
+  4
+ ],
+ "rows": [
+  {
+   "adapter": "flyhigh-engine-0.24.0-fg2",
+   "title": "FlyHighFG2 (0.24.0)",
+   "ms": {
+    "2": 2.304,
+    "3": 2.529,
+    "4": 2.742
+   },
+   "unfilled": [],
+   "batches": [
+    {
+     "factor": 2,
+     "rep": 0,
+     "processes": 1,
+     "each_ms": [
+      2.3148
+     ],
+     "ms": 2.3148
+    },
+    {
+     "factor": 2,
+     "rep": 0,
+     "processes": 2,
+     "each_ms": [
+      4.8441,
+      4.8581
+     ],
+     "ms": 2.4255
+    },
+    {
+     "factor": 2,
+     "rep": 0,
+     "processes": 4,
+     "each_ms": [
+      9.7115,
+      9.7373,
+      9.7386,
+      9.7252
+     ],
+     "ms": 2.432
+    },
+    {
+     "factor": 2,
+     "rep": 1,
+     "processes": 1,
+     "each_ms": [
+      2.2928
+     ],
+     "ms": 2.2928
+    },
+    {
+     "factor": 2,
+     "rep": 1,
+     "processes": 2,
+     "each_ms": [
+      4.85,
+      4.8507
+     ],
+     "ms": 2.4252
+    },
+    {
+     "factor": 2,
+     "rep": 1,
+     "processes": 4,
+     "each_ms": [
+      9.7403,
+      9.7537,
+      9.7215,
+      9.7336
+     ],
+     "ms": 2.4343
+    },
+    {
+     "factor": 3,
+     "rep": 0,
+     "processes": 1,
+     "each_ms": [
+      2.5245
+     ],
+     "ms": 2.5245
+    },
+    {
+     "factor": 3,
+     "rep": 0,
+     "processes": 2,
+     "each_ms": [
+      5.3754,
+      5.4014
+     ],
+     "ms": 2.6942
+    },
+    {
+     "factor": 3,
+     "rep": 0,
+     "processes": 4,
+     "each_ms": [
+      10.7972,
+      10.7763,
+      10.794,
+      10.7778
+     ],
+     "ms": 2.6966
+    },
+    {
+     "factor": 3,
+     "rep": 1,
+     "processes": 1,
+     "each_ms": [
+      2.5343
+     ],
+     "ms": 2.5343
+    },
+    {
+     "factor": 3,
+     "rep": 1,
+     "processes": 2,
+     "each_ms": [
+      5.3845,
+      5.383
+     ],
+     "ms": 2.6919
+    },
+    {
+     "factor": 3,
+     "rep": 1,
+     "processes": 4,
+     "each_ms": [
+      10.7819,
+      10.7764,
+      10.784,
+      10.7888
+     ],
+     "ms": 2.6957
+    },
+    {
+     "factor": 4,
+     "rep": 0,
+     "processes": 1,
+     "each_ms": [
+      2.7388
+     ],
+     "ms": 2.7388
+    },
+    {
+     "factor": 4,
+     "rep": 0,
+     "processes": 2,
+     "each_ms": [
+      5.8203,
+      5.8305
+     ],
+     "ms": 2.9127
+    },
+    {
+     "factor": 4,
+     "rep": 0,
+     "processes": 4,
+     "each_ms": [
+      11.7085,
+      11.7045,
+      11.7071,
+      11.7243
+     ],
+     "ms": 2.9278
+    },
+    {
+     "factor": 4,
+     "rep": 1,
+     "processes": 1,
+     "each_ms": [
+      2.7453
+     ],
+     "ms": 2.7453
+    },
+    {
+     "factor": 4,
+     "rep": 1,
+     "processes": 2,
+     "each_ms": [
+      5.8197,
+      5.8304
+     ],
+     "ms": 2.9125
+    },
+    {
+     "factor": 4,
+     "rep": 1,
+     "processes": 4,
+     "each_ms": [
+      11.7148,
+      11.7154,
+      11.7222,
+      11.719
+     ],
+     "ms": 2.9295
+    }
+   ]
+  },
+  {
+   "adapter": "flyhigh-engine-0.24.0-fg2-plain",
+   "title": "FlyHighFG2 plain (0.24.0)",
+   "ms": {
+    "2": 1.945,
+    "3": 2.165,
+    "4": 2.367
+   },
+   "unfilled": [],
+   "batches": [
+    {
+     "factor": 2,
+     "rep": 0,
+     "processes": 1,
+     "each_ms": [
+      1.9529
+     ],
+     "ms": 1.9529
+    },
+    {
+     "factor": 2,
+     "rep": 0,
+     "processes": 2,
+     "each_ms": [
+      4.0584,
+      4.0659
+     ],
+     "ms": 2.0311
+    },
+    {
+     "factor": 2,
+     "rep": 0,
+     "processes": 4,
+     "each_ms": [
+      8.2246,
+      8.0278,
+      8.2103,
+      8.2278
+     ],
+     "ms": 2.0429
+    },
+    {
+     "factor": 2,
+     "rep": 1,
+     "processes": 1,
+     "each_ms": [
+      1.9375
+     ],
+     "ms": 1.9375
+    },
+    {
+     "factor": 2,
+     "rep": 1,
+     "processes": 2,
+     "each_ms": [
+      4.0459,
+      4.0404
+     ],
+     "ms": 2.0216
+    },
+    {
+     "factor": 2,
+     "rep": 1,
+     "processes": 4,
+     "each_ms": [
+      8.2481,
+      8.142,
+      8.0198,
+      8.0446
+     ],
+     "ms": 2.0282
+    },
+    {
+     "factor": 3,
+     "rep": 0,
+     "processes": 1,
+     "each_ms": [
+      2.1575
+     ],
+     "ms": 2.1575
+    },
+    {
+     "factor": 3,
+     "rep": 0,
+     "processes": 2,
+     "each_ms": [
+      4.5858,
+      4.5965
+     ],
+     "ms": 2.2956
+    },
+    {
+     "factor": 3,
+     "rep": 0,
+     "processes": 4,
+     "each_ms": [
+      9.1962,
+      9.1621,
+      9.1907,
+      9.1907
+     ],
+     "ms": 2.2962
+    },
+    {
+     "factor": 3,
+     "rep": 1,
+     "processes": 1,
+     "each_ms": [
+      2.1722
+     ],
+     "ms": 2.1722
+    },
+    {
+     "factor": 3,
+     "rep": 1,
+     "processes": 2,
+     "each_ms": [
+      4.5766,
+      4.5867
+     ],
+     "ms": 2.2908
+    },
+    {
+     "factor": 3,
+     "rep": 1,
+     "processes": 4,
+     "each_ms": [
+      9.1833,
+      9.1542,
+      9.1778,
+      9.1787
+     ],
+     "ms": 2.2934
+    },
+    {
+     "factor": 4,
+     "rep": 0,
+     "processes": 1,
+     "each_ms": [
+      2.3654
+     ],
+     "ms": 2.3654
+    },
+    {
+     "factor": 4,
+     "rep": 0,
+     "processes": 2,
+     "each_ms": [
+      5.0201,
+      5.0193
+     ],
+     "ms": 2.5098
+    },
+    {
+     "factor": 4,
+     "rep": 0,
+     "processes": 4,
+     "each_ms": [
+      9.9928,
+      10.0091,
+      10.0016,
+      9.9899
+     ],
+     "ms": 2.4996
+    },
+    {
+     "factor": 4,
+     "rep": 1,
+     "processes": 1,
+     "each_ms": [
+      2.3685
+     ],
+     "ms": 2.3685
+    },
+    {
+     "factor": 4,
+     "rep": 1,
+     "processes": 2,
+     "each_ms": [
+      4.9841,
+      4.9693
+     ],
+     "ms": 2.4883
+    },
+    {
+     "factor": 4,
+     "rep": 1,
+     "processes": 4,
+     "each_ms": [
+      10.0383,
+      10.0388,
+      10.0536,
+      10.0605
+     ],
+     "ms": 2.5119
+    }
+   ]
+  },
+  {
+   "adapter": "flyhigh-engine-0.24.0-fg2s",
+   "title": "FlyHighFG2s (0.24.0)",
+   "ms": {
+    "2": 1.389,
+    "3": 1.625,
+    "4": 1.828
+   },
+   "unfilled": [],
+   "batches": [
+    {
+     "factor": 2,
+     "rep": 0,
+     "processes": 1,
+     "each_ms": [
+      1.3964
+     ],
+     "ms": 1.3964
+    },
+    {
+     "factor": 2,
+     "rep": 0,
+     "processes": 2,
+     "each_ms": [
+      2.9319,
+      2.9341
+     ],
+     "ms": 1.4665
+    },
+    {
+     "factor": 2,
+     "rep": 0,
+     "processes": 4,
+     "each_ms": [
+      5.8482,
+      5.8442,
+      5.8586,
+      5.8294
+     ],
+     "ms": 1.4613
+    },
+    {
+     "factor": 2,
+     "rep": 1,
+     "processes": 1,
+     "each_ms": [
+      1.3809
+     ],
+     "ms": 1.3809
+    },
+    {
+     "factor": 2,
+     "rep": 1,
+     "processes": 2,
+     "each_ms": [
+      2.9162,
+      2.9162
+     ],
+     "ms": 1.4581
+    },
+    {
+     "factor": 2,
+     "rep": 1,
+     "processes": 4,
+     "each_ms": [
+      5.8415,
+      5.8251,
+      5.8319,
+      5.8555
+     ],
+     "ms": 1.4596
+    },
+    {
+     "factor": 3,
+     "rep": 0,
+     "processes": 1,
+     "each_ms": [
+      1.625
+     ],
+     "ms": 1.625
+    },
+    {
+     "factor": 3,
+     "rep": 0,
+     "processes": 2,
+     "each_ms": [
+      3.3898,
+      3.3823
+     ],
+     "ms": 1.693
+    },
+    {
+     "factor": 3,
+     "rep": 0,
+     "processes": 4,
+     "each_ms": [
+      6.747,
+      6.7491,
+      6.7434,
+      6.7404
+     ],
+     "ms": 1.6862
+    },
+    {
+     "factor": 3,
+     "rep": 1,
+     "processes": 1,
+     "each_ms": [
+      1.6245
+     ],
+     "ms": 1.6245
+    },
+    {
+     "factor": 3,
+     "rep": 1,
+     "processes": 2,
+     "each_ms": [
+      3.3887,
+      3.3816
+     ],
+     "ms": 1.6926
+    },
+    {
+     "factor": 3,
+     "rep": 1,
+     "processes": 4,
+     "each_ms": [
+      6.7374,
+      6.749,
+      6.7553,
+      6.7431
+     ],
+     "ms": 1.6865
+    },
+    {
+     "factor": 4,
+     "rep": 0,
+     "processes": 1,
+     "each_ms": [
+      1.8248
+     ],
+     "ms": 1.8248
+    },
+    {
+     "factor": 4,
+     "rep": 0,
+     "processes": 2,
+     "each_ms": [
+      3.8834,
+      3.8931
+     ],
+     "ms": 1.9441
+    },
+    {
+     "factor": 4,
+     "rep": 0,
+     "processes": 4,
+     "each_ms": [
+      7.7563,
+      7.7335,
+      7.7633,
+      7.7673
+     ],
+     "ms": 1.9388
+    },
+    {
+     "factor": 4,
+     "rep": 1,
+     "processes": 1,
+     "each_ms": [
+      1.8317
+     ],
+     "ms": 1.8317
+    },
+    {
+     "factor": 4,
+     "rep": 1,
+     "processes": 2,
+     "each_ms": [
+      3.8565,
+      3.8535
+     ],
+     "ms": 1.9275
+    },
+    {
+     "factor": 4,
+     "rep": 1,
+     "processes": 4,
+     "each_ms": [
+      7.7835,
+      7.7537,
+      7.7726,
+      7.7752
+     ],
+     "ms": 1.9428
+    }
+   ]
+  },
+  {
+   "adapter": "lsfg-3.1",
+   "title": "LSFG 3.1",
+   "ms": {
+    "2": 1.358,
+    "3": 2.3,
+    "4": 3.249
+   },
+   "unfilled": [],
+   "batches": [
+    {
+     "factor": 2,
+     "rep": 0,
+     "processes": 1,
+     "each_ms": [
+      1.3591
+     ],
+     "ms": 1.3591
+    },
+    {
+     "factor": 2,
+     "rep": 0,
+     "processes": 2,
+     "each_ms": [
+      2.9133,
+      2.9137
+     ],
+     "ms": 1.4567
+    },
+    {
+     "factor": 2,
+     "rep": 0,
+     "processes": 4,
+     "each_ms": [
+      5.9005,
+      5.8975,
+      5.8799,
+      5.9132
+     ],
+     "ms": 1.4744
+    },
+    {
+     "factor": 2,
+     "rep": 1,
+     "processes": 1,
+     "each_ms": [
+      1.356
+     ],
+     "ms": 1.356
+    },
+    {
+     "factor": 2,
+     "rep": 1,
+     "processes": 2,
+     "each_ms": [
+      2.9131,
+      2.9129
+     ],
+     "ms": 1.4565
+    },
+    {
+     "factor": 2,
+     "rep": 1,
+     "processes": 4,
+     "each_ms": [
+      5.8962,
+      5.8873,
+      5.8877,
+      5.8922
+     ],
+     "ms": 1.4727
+    },
+    {
+     "factor": 3,
+     "rep": 0,
+     "processes": 1,
+     "each_ms": [
+      2.303
+     ],
+     "ms": 2.303
+    },
+    {
+     "factor": 3,
+     "rep": 0,
+     "processes": 2,
+     "each_ms": [
+      4.9416,
+      4.9422
+     ],
+     "ms": 2.4709
+    },
+    {
+     "factor": 3,
+     "rep": 0,
+     "processes": 4,
+     "each_ms": [
+      9.9554,
+      9.9828,
+      9.9557,
+      9.9448
+     ],
+     "ms": 2.4899
+    },
+    {
+     "factor": 3,
+     "rep": 1,
+     "processes": 1,
+     "each_ms": [
+      2.2977
+     ],
+     "ms": 2.2977
+    },
+    {
+     "factor": 3,
+     "rep": 1,
+     "processes": 2,
+     "each_ms": [
+      4.9384,
+      4.9389
+     ],
+     "ms": 2.4693
+    },
+    {
+     "factor": 3,
+     "rep": 1,
+     "processes": 4,
+     "each_ms": [
+      9.9834,
+      9.9838,
+      9.9445,
+      9.9428
+     ],
+     "ms": 2.4909
+    },
+    {
+     "factor": 4,
+     "rep": 0,
+     "processes": 1,
+     "each_ms": [
+      3.2526
+     ],
+     "ms": 3.2526
+    },
+    {
+     "factor": 4,
+     "rep": 0,
+     "processes": 2,
+     "each_ms": [
+      6.9785,
+      6.9778
+     ],
+     "ms": 3.4891
+    },
+    {
+     "factor": 4,
+     "rep": 0,
+     "processes": 4,
+     "each_ms": [
+      14.0401,
+      14.0396,
+      13.9926,
+      13.9982
+     ],
+     "ms": 3.5044
+    },
+    {
+     "factor": 4,
+     "rep": 1,
+     "processes": 1,
+     "each_ms": [
+      3.2452
+     ],
+     "ms": 3.2452
+    },
+    {
+     "factor": 4,
+     "rep": 1,
+     "processes": 2,
+     "each_ms": [
+      6.9791,
+      6.9789
+     ],
+     "ms": 3.4895
+    },
+    {
+     "factor": 4,
+     "rep": 1,
+     "processes": 4,
+     "each_ms": [
+      14.0184,
+      14.0201,
+      14.0155,
+      14.0179
+     ],
+     "ms": 3.5045
+    }
+   ]
+  },
+  {
+   "adapter": "lsfg-3.1-flow50",
+   "title": "LSFG 3.1, flow scale 0.50",
+   "ms": {
+    "2": 0.814,
+    "3": 1.498,
+    "4": 2.155
+   },
+   "unfilled": [],
+   "batches": [
+    {
+     "factor": 2,
+     "rep": 0,
+     "processes": 1,
+     "each_ms": [
+      0.9459
+     ],
+     "ms": 0.9459
+    },
+    {
+     "factor": 2,
+     "rep": 0,
+     "processes": 2,
+     "each_ms": [
+      1.6282,
+      1.6284
+     ],
+     "ms": 0.8141
+    },
+    {
+     "factor": 2,
+     "rep": 0,
+     "processes": 4,
+     "each_ms": [
+      3.7781,
+      3.7894,
+      3.5358,
+      3.7467
+     ],
+     "ms": 0.9274
+    },
+    {
+     "factor": 2,
+     "rep": 1,
+     "processes": 1,
+     "each_ms": [
+      0.9476
+     ],
+     "ms": 0.9476
+    },
+    {
+     "factor": 2,
+     "rep": 1,
+     "processes": 2,
+     "each_ms": [
+      1.6312,
+      1.6281
+     ],
+     "ms": 0.8148
+    },
+    {
+     "factor": 2,
+     "rep": 1,
+     "processes": 4,
+     "each_ms": [
+      3.3241,
+      3.5831,
+      3.6228,
+      3.8112
+     ],
+     "ms": 0.8942
+    },
+    {
+     "factor": 3,
+     "rep": 0,
+     "processes": 1,
+     "each_ms": [
+      1.76
+     ],
+     "ms": 1.76
+    },
+    {
+     "factor": 3,
+     "rep": 0,
+     "processes": 2,
+     "each_ms": [
+      2.9648,
+      2.9541
+     ],
+     "ms": 1.4797
+    },
+    {
+     "factor": 3,
+     "rep": 0,
+     "processes": 4,
+     "each_ms": [
+      8.1514,
+      8.2005,
+      7.5447,
+      7.9719
+     ],
+     "ms": 1.9896
+    },
+    {
+     "factor": 3,
+     "rep": 1,
+     "processes": 1,
+     "each_ms": [
+      1.8128
+     ],
+     "ms": 1.8128
+    },
+    {
+     "factor": 3,
+     "rep": 1,
+     "processes": 2,
+     "each_ms": [
+      3.0503,
+      3.0135
+     ],
+     "ms": 1.5159
+    },
+    {
+     "factor": 3,
+     "rep": 1,
+     "processes": 4,
+     "each_ms": [
+      8.1357,
+      8.4064,
+      8.155,
+      8.0691
+     ],
+     "ms": 2.0474
+    },
+    {
+     "factor": 4,
+     "rep": 0,
+     "processes": 1,
+     "each_ms": [
+      2.4053
+     ],
+     "ms": 2.4053
+    },
+    {
+     "factor": 4,
+     "rep": 0,
+     "processes": 2,
+     "each_ms": [
+      4.2986,
+      4.3416
+     ],
+     "ms": 2.16
+    },
+    {
+     "factor": 4,
+     "rep": 0,
+     "processes": 4,
+     "each_ms": [
+      10.3047,
+      11.9796,
+      12.1,
+      12.2402
+     ],
+     "ms": 2.8997
+    },
+    {
+     "factor": 4,
+     "rep": 1,
+     "processes": 1,
+     "each_ms": [
+      2.6116
+     ],
+     "ms": 2.6116
+    },
+    {
+     "factor": 4,
+     "rep": 1,
+     "processes": 2,
+     "each_ms": [
+      4.3196,
+      4.2829
+     ],
+     "ms": 2.1506
+    },
+    {
+     "factor": 4,
+     "rep": 1,
+     "processes": 4,
+     "each_ms": [
+      11.9503,
+      11.7772,
+      11.7064,
+      12.0199
+     ],
+     "ms": 2.9655
+    }
+   ]
+  }
+ ]
+}

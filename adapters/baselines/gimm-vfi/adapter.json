@@ -1,0 +1,28 @@
+{
+  "name": "gimm-vfi-r",
+  "title": "GIMM-VFI-R",
+  "version": "GIMM-VFI dbc5644, gimmvfi_r_arb",
+  "cmd": ["python", "run.py"],
+  "factors": [2, 3, 4],
+  "input": "image-only",
+  "ensemble": false,
+  "serve": true,
+  "license": "code S-Lab License 1.0 (non-commercial); weights on Hugging Face without a licence tag",
+  "notes": "The RAFT-based model, all phases of a pair in one forward pass as in src/video_Nx.py. Scale 1.0 up to 1280x720, 0.5 up to 2048x1080, 0.25 above, as upstream sets it. Needs CuPy 13. Each pair on its own, fp32, no test-time augmentation; frames are padded to the model's stride by edge replication and cropped back.",
+  "upstream": {
+    "repo": "https://github.com/GSeanCDAT/GIMM-VFI",
+    "commit": "dbc56449994a3c2e045d46fd46bed570239913f8"
+  },
+  "weights": [
+    {
+      "file": "weights/pretrained_ckpt/gimmvfi_r_arb.pt",
+      "sha256": "1dff0ac3ca91483950eff814818115ff90cc3d16070089cc8cc3090eb3ee76f2",
+      "source": "https://huggingface.co/GSean/GIMM-VFI/resolve/ab7735cdcfbd2e03c1bf2819380a25e8a4f321d1/gimmvfi_r_arb.pt"
+    },
+    {
+      "file": "weights/pretrained_ckpt/raft-things.pth",
+      "sha256": "fcfa4125d6418f4de95d84aec20a3c5f4e205101715a79f193243c186ac9a7e1",
+      "source": "https://huggingface.co/GSean/GIMM-VFI/resolve/ab7735cdcfbd2e03c1bf2819380a25e8a4f321d1/raft-things.pth"
+    }
+  ]
+}

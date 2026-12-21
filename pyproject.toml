@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fhbench"
+version = "0.1.0"
+description = "FlyHigh Bench: a reproducible benchmark for frame generation and frame interpolation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+dependencies = [
+    "numpy",
+    "opencv-python-headless==5.0.0.93",
+    "torch",
+    "lpips==0.1.4",
+]
+
+[project.optional-dependencies]
+full = ["DISTS_pytorch==0.1", "flip-evaluator==1.7"]
+charts = ["matplotlib>=3.8"]
+
+[project.scripts]
+fhbench = "fhbench.__main__:main"
+
+[tool.setuptools]
+packages = ["fhbench"]

@@ -1,0 +1,18 @@
+{
+ "name": "uvg_jockey_000",
+ "fps": 120,
+ "frames": 97,
+ "width": 1920,
+ "height": 1080,
+ "tags": [
+  "public",
+  "camera",
+  "uvg"
+ ],
+ "source": "UVG dataset Jockey, frames 0-96",
+ "license": "CC BY-NC 3.0; cite Mercat, Viitanen, Vanne, UVG dataset, MMSys 2020; (c) Digiturk",
+ "ground_truth": "captured 120 fps frames (short exposure: not identical to a real 30/60 fps capture)",
+ "conversion": "ffmpeg -v error -f rawvideo -pix_fmt yuv420p -video_size 1920x1080 -framerate 120 -i <archive>/Jockey_1920x1080_120fps_420_8bit_YUV.yuv -vf select=between(n\\,0\\,96),scale=in_color_matrix=bt709:in_range=tv:out_range=pc:flags=bicubic+accurate_rnd+full_chroma_int,format=rgb24 -fps_mode passthrough -start_number 0 <out>/%06d.png",
+ "download": "https://ultravideo.fi/video/Jockey_1920x1080_120fps_420_8bit_YUV_RAW.7z",
+ "frames_sha256": "f4b383978de0ededc7354694ac90ac077b1fd54a44efa4484240f3abe24f49b9"
+}

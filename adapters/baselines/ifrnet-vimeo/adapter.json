@@ -1,0 +1,23 @@
+{
+  "name": "ifrnet-l-vimeo",
+  "title": "IFRNet-L (Vimeo)",
+  "version": "IFRNet b117bca, IFRNet-L, Vimeo90K checkpoint",
+  "cmd": ["python", "run.py"],
+  "factors": [2, 4],
+  "input": "image-only",
+  "ensemble": false,
+  "serve": true,
+  "license": "code MIT; weights from the upstream download without a licence of their own",
+  "notes": "The paper's main model, fixed-phase: phases come from recursive midpoints, so only x2 and x4. Each pair on its own, fp32, no test-time augmentation; frames are padded to the model's stride by edge replication and cropped back.",
+  "upstream": {
+    "repo": "https://github.com/ltkong218/IFRNet",
+    "commit": "b117bcafcf074b2de756b882f8a6ca02c3169bfe"
+  },
+  "weights": [
+    {
+      "file": "weights/IFRNet_L_Vimeo90K.pth",
+      "sha256": "b5116185ad5fa7a06ae9b0c219b345a2808d598c9853eb2fb77c6cf5801a6219",
+      "source": "the folder linked in the upstream README"
+    }
+  ]
+}

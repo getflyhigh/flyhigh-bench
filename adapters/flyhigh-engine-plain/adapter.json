@@ -1,0 +1,13 @@
+{
+  "name": "flyhigh-engine-0.24.0-fg2-plain",
+  "title": "FlyHighFG2 plain (0.24.0)",
+  "version": "FlyHigh Engine v0.24.0, model FlyHighFG2, precise motion off",
+  "cmd": ["../flyhigh-engine/target/release/fhb-adapter-flyhigh-engine", "--model", "../flyhigh-engine/models/flyhighfg2", "--fast", "--linear", "--static", "--k", "1"],
+  "factors": [2, 3, 4],
+  "input": "image-only",
+  "ensemble": false,
+  "serve": true,
+  "cost": true,
+  "license": "engine Apache-2.0; weights CC BY-NC 4.0 for noncommercial use (models/WEIGHTS_LICENSE.md of the engine)",
+  "notes": "The engine through its library API: real-time mode with the fast render, static protection on, the other options at the defaults of v0.24.0. One generator per clip. Precise motion off: the pair stage in one pass on 480 lines, the stage the engine steps down to when a GPU cannot afford precise motion. Uses the binary and the models folder of adapters/flyhigh-engine: build that one first."
+}

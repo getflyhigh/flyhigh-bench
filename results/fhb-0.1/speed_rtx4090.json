@@ -1,0 +1,45 @@
+{
+  "env": {
+    "gpu": "NVIDIA GeForce RTX 4090, driver 580.159.03"
+  },
+  "kind": "gpu",
+  "note": "GPU time of the method alone, frames staying on the GPU, each method with its own timer. The timers differ, so this orders methods by magnitude, not by percent. LSFG 3.1 has no GPU timer of its own: its number is the wall time per source frame at x2 from cost_rtx4090_1920x1080.json, and by that same clock FlyHighFG2 takes 1.57 ms and FlyHighFG2s 0.64 ms.",
+  "rows": [
+    {
+      "adapter": "flyhigh-engine-0.24.0-fg2",
+      "median_ms": 1.632,
+      "p99_ms": 1.64,
+      "width": 1920,
+      "height": 1080,
+      "factor": 2,
+      "timer": "wgpu timestamp queries: the pair stage and one generated frame"
+    },
+    {
+      "adapter": "flyhigh-engine-0.24.0-fg2s",
+      "median_ms": 0.623,
+      "p99_ms": 0.624,
+      "width": 1920,
+      "height": 1080,
+      "factor": 2,
+      "timer": "wgpu timestamp queries: the pair stage and one generated frame"
+    },
+    {
+      "adapter": "lsfg-3.1",
+      "median_ms": 0.659,
+      "p99_ms": 0.659,
+      "width": 1920,
+      "height": 1080,
+      "factor": 2,
+      "timer": "wall time per source frame with the GPU at its limit (fhbench cost)"
+    },
+    {
+      "adapter": "rife-4.26",
+      "median_ms": 17.493,
+      "p99_ms": 18.494,
+      "width": 1920,
+      "height": 1080,
+      "factor": 2,
+      "timer": "CUDA events around the forward pass, fp32 PyTorch"
+    }
+  ]
+}

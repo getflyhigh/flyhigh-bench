@@ -1,0 +1,23 @@
+{
+  "name": "amt-g",
+  "title": "AMT-G",
+  "version": "AMT 70f988f, AMT-G, Vimeo90K checkpoint",
+  "cmd": ["python", "run.py"],
+  "factors": [2, 4],
+  "input": "image-only",
+  "ensemble": false,
+  "serve": true,
+  "license": "code CC BY-NC 4.0; weights CC BY-NC-SA 4.0",
+  "notes": "A fixed-phase model: phases come from recursive midpoints, so only x2 and x4. Scale factor 1.0 up to 1280x720, 0.5 above, as upstream does for 2K and 4K. Each pair on its own, fp32, no test-time augmentation; frames are padded to the model's stride by edge replication and cropped back.",
+  "upstream": {
+    "repo": "https://github.com/MCG-NKU/AMT",
+    "commit": "70f988fbfc0d3d458beba1ee49caf876e57968fe"
+  },
+  "weights": [
+    {
+      "file": "weights/amt-g.pth",
+      "sha256": "a39af8744e8e6db16ebd29cb3dd09596fae38f360d8bb024288b3fe468256d07",
+      "source": "https://huggingface.co/lalala125/AMT/resolve/main/amt-g.pth"
+    }
+  ]
+}

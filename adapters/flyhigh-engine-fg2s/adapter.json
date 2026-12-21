@@ -1,0 +1,13 @@
+{
+  "name": "flyhigh-engine-0.24.0-fg2s",
+  "title": "FlyHighFG2s (0.24.0)",
+  "version": "FlyHigh Engine v0.24.0, model FlyHighFG2s",
+  "cmd": ["../flyhigh-engine/target/release/fhb-adapter-flyhigh-engine", "--model", "../flyhigh-engine/models/flyhighfg2s", "--fast", "--linear", "--static", "--k", "1", "--internal", "848x480"],
+  "factors": [2, 3, 4],
+  "input": "image-only",
+  "ensemble": false,
+  "serve": true,
+  "cost": true,
+  "license": "engine Apache-2.0; weights CC BY-NC 4.0 for noncommercial use (models/WEIGHTS_LICENSE.md of the engine)",
+  "notes": "The engine through its library API, set as the Framegen extension runs it: real-time mode with the fast render, static protection on, the other options at the defaults of v0.24.0. One generator per clip. The light model in one pass at 848 x 480 internal, the setting for slower GPUs. Uses the binary and the models folder of adapters/flyhigh-engine: build that one first."
+}

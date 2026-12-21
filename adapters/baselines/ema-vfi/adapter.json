@@ -1,0 +1,23 @@
+{
+  "name": "ema-vfi-t",
+  "title": "EMA-VFI",
+  "version": "EMA-VFI 75b6f6a, ours_t",
+  "cmd": ["python", "run.py"],
+  "factors": [2, 3, 4],
+  "input": "image-only",
+  "ensemble": false,
+  "serve": true,
+  "license": "code Apache-2.0; weights linked from the upstream README without a licence of their own",
+  "notes": "The arbitrary-phase model ours_t as in demo_Nx.py with the flip augmentation off: one backbone pass per pair, flow and refinement per phase. Flow scale 1.0 up to 1280x720, 0.5 up to 2048x1080, 0.25 above, as upstream benchmarks it. Each pair on its own, fp32, no test-time augmentation; frames are padded to the model's stride by edge replication and cropped back.",
+  "upstream": {
+    "repo": "https://github.com/MCG-NJU/EMA-VFI",
+    "commit": "75b6f6a889e695df875e103374040d47a4cfac7c"
+  },
+  "weights": [
+    {
+      "file": "weights/ckpt/ours_t.pkl",
+      "sha256": "c09e82d193e303d7b91f1e36bf535886b820cb56105574355211d60a6b557a99",
+      "source": "the folder linked in the upstream README"
+    }
+  ]
+}

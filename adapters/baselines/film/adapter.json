@@ -1,0 +1,23 @@
+{
+  "name": "film-style-pt",
+  "title": "FILM",
+  "version": "frame-interpolation-pytorch 33bf477, film_net Style, fp32",
+  "cmd": ["python", "run.py"],
+  "factors": [2, 3, 4],
+  "input": "image-only",
+  "ensemble": false,
+  "serve": true,
+  "license": "port Apache-2.0; weights converted from google-research/frame-interpolation (Apache-2.0)",
+  "notes": "The Style weights of film_net through the PyTorch port. x2 and x4 by recursive midpoints, as FILM is trained; x3 is not reachable by midpoints, so its two phases are predicted directly and are weaker. Each pair on its own, fp32, no test-time augmentation; frames are padded to the model's stride by edge replication and cropped back.",
+  "upstream": {
+    "repo": "https://github.com/dajes/frame-interpolation-pytorch",
+    "commit": "33bf477ea2c65a2ed1b5f2280ee1f02be06910e8"
+  },
+  "weights": [
+    {
+      "file": "weights/film_net_fp32.pt",
+      "sha256": "f810cada26d0c288e50a27eac43af74446eb84b857ccbc77a22bb006f4d27240",
+      "source": "https://github.com/dajes/frame-interpolation-pytorch/releases/download/v1.0.2/film_net_fp32.pt"
+    }
+  ]
+}

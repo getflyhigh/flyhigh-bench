@@ -1,0 +1,26 @@
+{
+  "name": "lsfg-3.1-flow50",
+  "title": "LSFG 3.1, flow scale 0.50",
+  "version": "Lossless.dll sha256 626b196d799606cd4250b7b29e04228692ab70cf56a5d1bbb56d748c8219f0eb; lsfg-vk ff1a0f7",
+  "cmd": [
+    "python",
+    "../lsfg-3.1/run.py",
+    "--flow-scale",
+    "0.50"
+  ],
+  "factors": [
+    2,
+    3,
+    4
+  ],
+  "input": "image-only",
+  "ensemble": false,
+  "serve": true,
+  "cost": true,
+  "license": "proprietary (a purchased Lossless.dll, not redistributed); lsfg-vk MIT",
+  "notes": "LSFG 3.1 as adapters/baselines/lsfg-3.1 runs it, with flow scale 0.50, the setting advised for 3840 x 2160. Uses that adapter's script and binary; Lossless.dll lies beside this adapter.json too.",
+  "upstream": {
+    "repo": "https://git.lsfg-vk.dev/lsfg-vk-archive.git",
+    "commit": "ff1a0f72a7d6d08b84d58b7b4dc5f05c9f904f98"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "example-blend",
+  "version": "1",
+  "cmd": ["python", "run.py"],
+  "factors": [2, 3, 4],
+  "input": "image-only",
+  "ensemble": false,
+  "serve": true,
+  "cost": true,
+  "license": "Apache-2.0",
+  "notes": "The adapter to copy: a linear cross-fade of the two input frames."
+}

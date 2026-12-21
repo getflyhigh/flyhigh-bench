@@ -1,0 +1,72 @@
+{
+  "env": {
+    "gpu": "NVIDIA GeForce RTX 5090, driver 580.159.03"
+  },
+  "kind": "gpu",
+  "note": "GPU time of the method alone, frames staying on the GPU, each method with its own timer. The timers differ, so this orders methods by magnitude, not by percent. The FlyHigh models and LSFG 3.1 were timed on the RTX 4090 only.",
+  "rows": [
+    {
+      "adapter": "rife-4.26",
+      "median_ms": 11.7,
+      "p99_ms": 11.7,
+      "width": 1920,
+      "height": 1080,
+      "factor": 2,
+      "timer": "CUDA events around the forward pass, fp32 PyTorch"
+    },
+    {
+      "adapter": "film-style-pt",
+      "median_ms": 210.3,
+      "p99_ms": 210.3,
+      "width": 1920,
+      "height": 1080,
+      "factor": 2,
+      "timer": "CUDA events around the forward pass, fp32 PyTorch"
+    },
+    {
+      "adapter": "amt-g",
+      "median_ms": 77.7,
+      "p99_ms": 77.7,
+      "width": 1920,
+      "height": 1080,
+      "factor": 2,
+      "timer": "CUDA events around the forward pass, fp32 PyTorch"
+    },
+    {
+      "adapter": "ema-vfi-t",
+      "median_ms": 142.0,
+      "p99_ms": 142.0,
+      "width": 1920,
+      "height": 1080,
+      "factor": 2,
+      "timer": "CUDA events around the forward pass, fp32 PyTorch"
+    },
+    {
+      "adapter": "ifrnet-l-gopro",
+      "median_ms": 75.8,
+      "p99_ms": 75.8,
+      "width": 1920,
+      "height": 1080,
+      "factor": 2,
+      "timer": "CUDA events around the forward pass, fp32 PyTorch"
+    },
+    {
+      "adapter": "ifrnet-l-vimeo",
+      "median_ms": 76.5,
+      "p99_ms": 76.5,
+      "width": 1920,
+      "height": 1080,
+      "factor": 2,
+      "timer": "CUDA events around the forward pass, fp32 PyTorch"
+    },
+    {
+      "adapter": "gimm-vfi-r",
+      "median_ms": 206.3,
+      "p99_ms": 206.3,
+      "width": 1920,
+      "height": 1080,
+      "factor": 2,
+      "timer": "CUDA events around the forward pass, fp32 PyTorch"
+    }
+  ]
+}

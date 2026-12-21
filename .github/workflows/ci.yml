@@ -1,0 +1,49 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  harness:
+    name: harness on the synthetic split
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          pip install torch==2.11.0 torchvision==0.26.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -e ".[charts]"
+      - name: Synthetic split, example adapter, anchors
+        run: |
+          fhbench synth content --w 480 --h 270 --frames 9
+          fhbench run content runs/ci adapters/example adapters/anchors/repeat adapters/anchors/blend adapters/anchors/dis --factors 2,4
+          fhbench score content runs/ci example-blend anchor-repeat anchor-blend anchor-dis --factors 2,4
+          fhbench report content runs/ci example-blend anchor-repeat anchor-blend anchor-dis --ref anchor-dis --factors 2,4 --out runs/ci/report.json
+          fhbench fhb content runs/ci --highlight example-blend
+          fhbench charts content runs/ci --out charts-ci --highlight example-blend
+      - name: The example adapter is the cross-fade anchor
+        run: |
+          python - <<'PY'
+          import json
+          r = json.load(open("runs/ci/report.json"))["groups"]["all"]
+          a, b = r["example-blend"]["psnr"][0], r["anchor-blend"]["psnr"][0]
+          assert abs(a - b) < 1e-6, (a, b)
+          assert r["anchor-dis"]["psnr"][0] > b > r["anchor-repeat"]["psnr"][0]
+          PY
+      - name: Stream mode
+        run: FHB_ALLOW_BUSY=1 fhbench perf content runs/ci-perf synthetic/syn_objects@x2 adapters/example
+      - name: Cost mode
+        run: |
+          FHB_ALLOW_BUSY=1 fhbench cost content runs/ci-cost synthetic/syn_objects adapters/example --count 200 --procs 1,2 --reps 1 --size 960x540
+          python - <<'PY'
+          import json
+          c = json.load(open("runs/ci-cost/cost.json"))
+          ms = c["rows"][0]["ms"]
+          assert (c["width"], c["height"]) == (960, 540), c
+          assert set(ms) == {"2", "3", "4"} and all(v > 0 for v in ms.values()), ms
+          PY
+      - name: Charts of the published results
+        run: fhbench charts results/fhb-0.1/content results/fhb-0.1/runs --out charts-published --highlight flyhigh-engine-0.24.0-fg2 --perf results/fhb-0.1/speed_rtx4090.json --cost results/fhb-0.1/cost_rtx4090_1920x1080.json --cost results/fhb-0.1/cost_rtx4090_3840x2160.json

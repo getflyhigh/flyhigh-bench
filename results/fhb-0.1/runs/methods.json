@@ -1,0 +1,86 @@
+{
+  "flyhigh-engine-0.24.0-fg2": {
+    "title": "FlyHighFG2 (0.24.0)",
+    "kind": "method",
+    "version": "FlyHigh Engine v0.24.0, model FlyHighFG2",
+    "adapter": "adapters/flyhigh-engine"
+  },
+  "flyhigh-engine-0.24.0-fg2-plain": {
+    "title": "FlyHighFG2 plain (0.24.0)",
+    "kind": "method",
+    "version": "FlyHigh Engine v0.24.0, model FlyHighFG2, precise motion off",
+    "adapter": "adapters/flyhigh-engine-plain"
+  },
+  "flyhigh-engine-0.24.0-fg2s": {
+    "title": "FlyHighFG2s (0.24.0)",
+    "kind": "method",
+    "version": "FlyHigh Engine v0.24.0, model FlyHighFG2s",
+    "adapter": "adapters/flyhigh-engine-fg2s"
+  },
+  "lsfg-3.1": {
+    "title": "LSFG 3.1",
+    "kind": "method",
+    "version": "Lossless.dll sha256 626b196d799606cd4250b7b29e04228692ab70cf56a5d1bbb56d748c8219f0eb; lsfg-vk ff1a0f7",
+    "adapter": "adapters/baselines/lsfg-3.1"
+  },
+  "rife-4.26": {
+    "title": "RIFE 4.26",
+    "kind": "method",
+    "version": "Practical-RIFE bbfd2ea, model 4.26",
+    "adapter": "adapters/baselines/rife"
+  },
+  "film-style-pt": {
+    "title": "FILM",
+    "kind": "method",
+    "version": "frame-interpolation-pytorch 33bf477, film_net Style, fp32",
+    "adapter": "adapters/baselines/film"
+  },
+  "ema-vfi-t": {
+    "title": "EMA-VFI",
+    "kind": "method",
+    "version": "EMA-VFI 75b6f6a, ours_t",
+    "adapter": "adapters/baselines/ema-vfi"
+  },
+  "gimm-vfi-r": {
+    "title": "GIMM-VFI-R",
+    "kind": "method",
+    "version": "GIMM-VFI dbc5644, gimmvfi_r_arb",
+    "adapter": "adapters/baselines/gimm-vfi"
+  },
+  "ifrnet-l-gopro": {
+    "title": "IFRNet-L (GoPro)",
+    "kind": "method",
+    "version": "IFRNet b117bca, IFRNet-L, GoPro checkpoint",
+    "adapter": "adapters/baselines/ifrnet"
+  },
+  "ifrnet-l-vimeo": {
+    "title": "IFRNet-L (Vimeo)",
+    "kind": "method",
+    "version": "IFRNet b117bca, IFRNet-L, Vimeo90K checkpoint",
+    "adapter": "adapters/baselines/ifrnet-vimeo"
+  },
+  "amt-g": {
+    "title": "AMT-G",
+    "kind": "method",
+    "version": "AMT 70f988f, AMT-G, Vimeo90K checkpoint",
+    "adapter": "adapters/baselines/amt"
+  },
+  "anchor-dis": {
+    "title": "anchor: DIS flow",
+    "kind": "anchor",
+    "version": "OpenCV DIS optical flow, preset medium",
+    "adapter": "adapters/anchors/dis"
+  },
+  "anchor-blend": {
+    "title": "anchor: blend",
+    "kind": "anchor",
+    "version": "1",
+    "adapter": "adapters/anchors/blend"
+  },
+  "anchor-repeat": {
+    "title": "anchor: repeat",
+    "kind": "anchor",
+    "version": "1",
+    "adapter": "adapters/anchors/repeat"
+  }
+}

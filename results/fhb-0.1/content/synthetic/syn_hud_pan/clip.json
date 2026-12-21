@@ -1,0 +1,37 @@
+{
+ "name": "syn_hud_pan",
+ "fps": 120,
+ "frames": 49,
+ "width": 1920,
+ "height": 1080,
+ "tags": [
+  "synthetic",
+  "hud",
+  "pan"
+ ],
+ "source": "synthetic",
+ "generator": {
+  "module": "fhbench.synth",
+  "seed": 1005,
+  "spec": {
+   "name": "syn_hud_pan",
+   "pan": [
+    8.0,
+    1.0
+   ],
+   "sprites": 2,
+   "hud": true,
+   "tags": [
+    "synthetic",
+    "hud",
+    "pan"
+   ],
+   "w": 1920,
+   "h": 1080,
+   "frames": 49
+  }
+ },
+ "license": "CC0-1.0",
+ "ground_truth": "exact",
+ "frames_sha256": "714595066a46c20ab8daa427f58d2713e740012260b88330d52f28dc36dc113e"
+}

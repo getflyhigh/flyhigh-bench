@@ -1,0 +1,17 @@
+{
+  "name": "lsfg-3.1",
+  "title": "LSFG 3.1",
+  "version": "Lossless.dll sha256 626b196d799606cd4250b7b29e04228692ab70cf56a5d1bbb56d748c8219f0eb; lsfg-vk ff1a0f7",
+  "cmd": ["python", "run.py"],
+  "factors": [2, 3, 4],
+  "input": "image-only",
+  "ensemble": false,
+  "serve": true,
+  "cost": true,
+  "license": "proprietary (a purchased Lossless.dll, not redistributed); lsfg-vk MIT",
+  "notes": "The LSFG 3.1 shaders of Lossless Scaling, run headless through lsfg-vk on Vulkan: one context per clip, flow scale 1.0, quality mode, SDR. The first present of a clip, against a cleared image, is discarded. native/ is a CMake project that builds against the lsfg-vk checkout in upstream/ (or -DLSFG_VK_DIR); FHB_LSFG_BIN names the binary, and Lossless.dll lies beside adapter.json.",
+  "upstream": {
+    "repo": "https://git.lsfg-vk.dev/lsfg-vk-archive.git",
+    "commit": "ff1a0f72a7d6d08b84d58b7b4dc5f05c9f904f98"
+  }
+}

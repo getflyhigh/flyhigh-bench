@@ -1,0 +1,40 @@
+{
+ "name": "syn_objects",
+ "fps": 120,
+ "frames": 49,
+ "width": 1920,
+ "height": 1080,
+ "tags": [
+  "synthetic",
+  "objects",
+  "occlusion"
+ ],
+ "source": "synthetic",
+ "generator": {
+  "module": "fhbench.synth",
+  "seed": 1002,
+  "spec": {
+   "name": "syn_objects",
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "sprites": 6,
+   "sprite_speed": [
+    2.0,
+    9.0
+   ],
+   "tags": [
+    "synthetic",
+    "objects",
+    "occlusion"
+   ],
+   "w": 1920,
+   "h": 1080,
+   "frames": 49
+  }
+ },
+ "license": "CC0-1.0",
+ "ground_truth": "exact",
+ "frames_sha256": "fcd3c4ffed9f5f1d010f97ad50879917caf1f954fdb001c078447cd5c503067e"
+}

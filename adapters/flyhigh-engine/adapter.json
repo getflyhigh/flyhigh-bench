@@ -1,0 +1,16 @@
+{
+  "name": "flyhigh-engine-0.24.0-fg2",
+  "title": "FlyHighFG2 (0.24.0)",
+  "version": "FlyHigh Engine v0.24.0, model FlyHighFG2",
+  "cmd": ["target/release/fhb-adapter-flyhigh-engine", "--model", "models/flyhighfg2", "--fast", "--linear", "--static", "--k", "1"],
+  "env": {
+    "FH_PRECISE": "1"
+  },
+  "factors": [2, 3, 4],
+  "input": "image-only",
+  "ensemble": false,
+  "serve": true,
+  "cost": true,
+  "license": "engine Apache-2.0; weights CC BY-NC 4.0 for noncommercial use (models/WEIGHTS_LICENSE.md of the engine)",
+  "notes": "The engine through its library API, set as the Framegen extension runs it: real-time mode with the fast render, static protection on, the other options at the defaults of v0.24.0. One generator per clip. Precise motion on: 1408 x 800 internal at 1080p. Build with cargo build --release and copy the models folder of the engine's v0.24.0 tag next to adapter.json."
+}

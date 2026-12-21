@@ -1,0 +1,39 @@
+{
+ "name": "syn_hud_flick",
+ "fps": 120,
+ "frames": 49,
+ "width": 1920,
+ "height": 1080,
+ "tags": [
+  "synthetic",
+  "hud",
+  "flick",
+  "motion_large"
+ ],
+ "source": "synthetic",
+ "generator": {
+  "module": "fhbench.synth",
+  "seed": 1006,
+  "spec": {
+   "name": "syn_hud_flick",
+   "pan": [
+    30.0,
+    0.0
+   ],
+   "sprites": 0,
+   "hud": true,
+   "tags": [
+    "synthetic",
+    "hud",
+    "flick",
+    "motion_large"
+   ],
+   "w": 1920,
+   "h": 1080,
+   "frames": 49
+  }
+ },
+ "license": "CC0-1.0",
+ "ground_truth": "exact",
+ "frames_sha256": "b5fca44aa5ea424d5a7f5ede48fcea8da566b67a2b9c173c67b2b35b1d683a97"
+}

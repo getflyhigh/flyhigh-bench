@@ -1,0 +1,41 @@
+{
+ "name": "syn_fence",
+ "fps": 120,
+ "frames": 49,
+ "width": 1920,
+ "height": 1080,
+ "tags": [
+  "synthetic",
+  "periodic",
+  "occlusion"
+ ],
+ "source": "synthetic",
+ "generator": {
+  "module": "fhbench.synth",
+  "seed": 1004,
+  "spec": {
+   "name": "syn_fence",
+   "pan": [
+    2.0,
+    0.0
+   ],
+   "sprites": 0,
+   "fence": [
+    36,
+    10,
+    7.0
+   ],
+   "tags": [
+    "synthetic",
+    "periodic",
+    "occlusion"
+   ],
+   "w": 1920,
+   "h": 1080,
+   "frames": 49
+  }
+ },
+ "license": "CC0-1.0",
+ "ground_truth": "exact",
+ "frames_sha256": "0d2ae8fe55c3fe15d8b85af75da5c5e3df342da5f6053a181343ec3d8679787a"
+}

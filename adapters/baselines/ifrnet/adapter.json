@@ -1,0 +1,23 @@
+{
+  "name": "ifrnet-l-gopro",
+  "title": "IFRNet-L (GoPro)",
+  "version": "IFRNet b117bca, IFRNet-L, GoPro checkpoint",
+  "cmd": ["python", "run.py"],
+  "factors": [2, 3, 4],
+  "input": "image-only",
+  "ensemble": false,
+  "serve": true,
+  "license": "code MIT; weights from the upstream download without a licence of their own",
+  "notes": "The arbitrary-phase checkpoint, every phase predicted directly. It is trained on small motion and is weaker on large motion than the Vimeo90K checkpoint (ifrnet-vimeo). Each pair on its own, fp32, no test-time augmentation; frames are padded to the model's stride by edge replication and cropped back.",
+  "upstream": {
+    "repo": "https://github.com/ltkong218/IFRNet",
+    "commit": "b117bcafcf074b2de756b882f8a6ca02c3169bfe"
+  },
+  "weights": [
+    {
+      "file": "weights/checkpoints/IFRNet_large/IFRNet_L_GoPro.pth",
+      "sha256": "69e5f0e75b53ba9f8fcd6cbe766a924c26e09942aa561cfa983d08bc955019c1",
+      "source": "the folder linked in the upstream README"
+    }
+  ]
+}
