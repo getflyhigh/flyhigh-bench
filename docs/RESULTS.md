@@ -1,6 +1,6 @@
 # Results (FHB-0.1)
 
-Eleven methods and three anchors, two splits, multipliers x2, x3 and x4. Every number was computed by the harness from
+Twelve methods and three anchors, two splits, multipliers x2, x3 and x4. Every number was computed by the harness from
 the methods' own output frames. The per-frame scores are in [results/fhb-0.1](../results/fhb-0.1), and this command
 rebuilds every chart on this page:
 
@@ -15,10 +15,10 @@ fhbench charts results/fhb-0.1/content results/fhb-0.1/runs --out docs/charts \
 
 | | |
 |---|---|
-| Methods | FlyHigh Engine 0.24.0 with its models FlyHighFG2 (precise motion on), FlyHighFG2 plain (the same model without precise motion) and FlyHighFG2s (the light model in one pass, without it), set as the Framegen extension runs them; LSFG 3.1, RIFE 4.26, FILM, AMT-G, EMA-VFI, IFRNet-L (GoPro and Vimeo weights), GIMM-VFI-R; anchors: repeat, blend, DIS flow. Version, weights and settings of each are in its `adapter.json` |
+| Methods | FlyHigh Engine 0.24.0 with its models FlyHighFG2 (precise motion on), FlyHighFG2 plain (the same model without precise motion) and FlyHighFG2s (the light model in one pass, without it), set as the Framegen extension runs them; LSFG 3.1, NVIDIA Smooth Motion, RIFE 4.26, FILM, AMT-G, EMA-VFI, IFRNet-L (GoPro and Vimeo weights), GIMM-VFI-R; anchors: repeat, blend, DIS flow. Version, weights and settings of each are in its `adapter.json` |
 | Content | public split: 14 UVG clips, 1080p, 120 fps master; synthetic split: 8 clips, 1080p |
 | Metrics | the full profile of [the protocol](PROTOCOL.md) |
-| Hardware | the FlyHigh models on an RTX 4090; the other methods on an RTX 5090 (synthetic split) and a Tesla V100 (public split). The same method on two of these differs by at most 0.024 dB |
+| Hardware | the FlyHigh models and NVIDIA Smooth Motion on an RTX 4090; the other methods on an RTX 5090 (synthetic split) and a Tesla V100 (public split). The same method on two of these differs by at most 0.024 dB |
 
 ## FHB Score
 
@@ -124,6 +124,11 @@ setting that is lowered for large frames: the hollow points time it at 0.75 for 
 - LSFG 3.1 is measured through lsfg-vk: the frame-generation shaders of a purchased copy run headless on Vulkan, one
   context per clip, flow scale 1.0, quality mode. It is not a measurement of the Lossless Scaling application as a
   user runs it.
+- NVIDIA Smooth Motion is the frame generation of the NVIDIA driver (580.159.03 on Linux). It makes one frame per
+  interval, so it has x2 rows only and the FHB Score lists it as partial. The frames are the ones the driver hands to
+  the presentation engine, taken by a Vulkan layer below the driver's own on a machine without a display: timing on
+  a real display is not part of the result. Its output is not identical between runs: a score moves by about 0.001 dB. It has no cost mode
+  here and no row in the speed tables.
 - No game or animation content with a redistributable licence yet, no latency, pacing or human comparisons, no
   methods that use motion vectors and depth.
 
@@ -143,6 +148,7 @@ Means over clips. `fhbench report` prints means with their intervals for every s
 | RIFE 4.26 | 34.43 | 0.8826 | 0.1507 | 0.0231 | 0.0622 | 0.878 | -0.82 [-1.37, -0.29] |
 | anchor: DIS flow | 34.24 | 0.8946 | 0.1668 | 0.0453 | 0.0631 | 0.657 | -0.63 [-1.06, -0.20] |
 | LSFG 3.1 | 33.84 | 0.8904 | 0.1692 | 0.0427 | 0.0657 | 0.668 | -0.23 [-0.55, +0.15] |
+| NVIDIA Smooth Motion | 33.71 | 0.8817 | 0.1668 | 0.0395 | 0.0666 | 0.705 | -0.11 [-0.43, +0.18] |
 | IFRNet-L (GoPro) | 33.66 | 0.8871 | 0.2043 | 0.0649 | 0.0723 | 0.586 | -0.05 [-0.59, +0.64] |
 | **FlyHighFG2 (0.24.0)** | 33.61 | 0.8843 | 0.1571 | 0.0320 | 0.0637 | 0.804 |  |
 | FlyHighFG2 plain (0.24.0) | 33.04 | 0.8776 | 0.1628 | 0.0335 | 0.0677 | 0.789 | +0.57 [+0.30, +0.86] |
@@ -200,6 +206,7 @@ Means over clips. `fhbench report` prints means with their intervals for every s
 | **FlyHighFG2 (0.24.0)** | 35.00 | 0.9335 | 0.0633 | 0.0244 | 0.0657 | 0.973 |  |
 | AMT-G | 34.04 | 0.9514 | 0.0650 | 0.0370 | 0.0653 | 0.806 | +0.96 [-1.67, +3.67] |
 | IFRNet-L (GoPro) | 33.78 | 0.8982 | 0.1121 | 0.0517 | 0.0996 | 0.782 | +1.22 [-1.10, +4.23] |
+| NVIDIA Smooth Motion | 33.01 | 0.9150 | 0.0854 | 0.0314 | 0.0898 | 0.772 | +1.98 [-0.08, +4.41] |
 | FlyHighFG2 plain (0.24.0) | 32.33 | 0.9244 | 0.0692 | 0.0254 | 0.0784 | 0.950 | +2.67 [+1.57, +3.77] |
 | FlyHighFG2s (0.24.0) | 32.05 | 0.9201 | 0.0706 | 0.0242 | 0.0835 | 0.961 | +2.95 [+1.73, +4.19] |
 | anchor: blend | 23.36 | 0.6365 | 0.3070 | 0.1076 | 0.2668 | 0.902 | +11.64 [+6.01, +16.77] |
@@ -252,6 +259,7 @@ Means over clips. `fhbench report` prints means with their intervals for every s
 | FILM | 23.70 | 38.02 | 24.44 | 39.46 | 33.38 | 30.12 | 20.64 |
 | anchor: DIS flow | 21.71 | 35.94 | 24.12 | 36.73 | 32.52 | 29.30 | 20.84 |
 | **FlyHighFG2 (0.24.0)** | 25.96 | 39.18 | 23.37 | 34.05 | 31.84 | 29.18 | 19.08 |
+| NVIDIA Smooth Motion | 28.73 | 42.00 | 22.01 | 31.76 | 31.34 | 27.22 | 18.75 |
 | LSFG 3.1 | 28.24 | 40.58 | 23.99 | 36.22 | 30.76 | 29.18 | 20.71 |
 | EMA-VFI | 26.75 | 40.64 | 25.29 | 36.56 | 29.98 | 30.50 | 21.35 |
 | FlyHighFG2 plain (0.24.0) | 25.08 | 38.45 | 23.11 | 32.13 | 29.17 | 28.41 | 19.00 |

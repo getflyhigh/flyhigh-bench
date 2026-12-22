@@ -1,0 +1,16 @@
+{
+  "name": "nvidia-smooth-motion",
+  "title": "NVIDIA Smooth Motion",
+  "version": "NVIDIA driver 580.159.03, VK_LAYER_NV_present (libnvidia-present.so.580.159.03)",
+  "cmd": ["python", "run.py"],
+  "factors": [2],
+  "input": "image-only",
+  "ensemble": false,
+  "license": "proprietary (part of the NVIDIA driver, not redistributed)",
+  "env": {
+    "NVPRESENT_ENABLE_SMOOTH_MOTION": "1",
+    "VK_INSTANCE_LAYERS": "VK_LAYER_FHB_capture",
+    "FHB_VIRT_HZ": "120"
+  },
+  "notes": "The driver's own frame generation, run as a game would see it: native/fhb_feed presents the input frames through a Vulkan swapchain at 60 frames a second (FIFO, B8G8R8A8_UNORM, copied unchanged), with NVPRESENT_ENABLE_SMOOTH_MOTION=1. native/fhb_capture is a Vulkan layer below the driver's VK_LAYER_NV_present: it provides the swapchain (device images and a 120 Hz FIFO clock, for a machine with no display) and saves every image that reaches vkQueuePresentKHR. Presents that carry a VkPresentIdKHR are the input frames and must equal them bit for bit; the one present between two of them is the generated frame. An interval without exactly one generated frame gets the previous input frame (what a viewer would see) and is counted in adapter.log. Needs Linux, a GPU on which the driver offers Smooth Motion (measured on an RTX 4090) and an X server for the Vulkan surface (DISPLAY); FHB_SM_FEED names the feeder and VK_LAYER_PATH the folder of the layer's manifest. Output is not bit-identical between runs."
+}

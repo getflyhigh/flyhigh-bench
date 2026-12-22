@@ -23,6 +23,12 @@
     "version": "Lossless.dll sha256 626b196d799606cd4250b7b29e04228692ab70cf56a5d1bbb56d748c8219f0eb; lsfg-vk ff1a0f7",
     "adapter": "adapters/baselines/lsfg-3.1"
   },
+  "nvidia-smooth-motion": {
+    "title": "NVIDIA Smooth Motion",
+    "kind": "method",
+    "version": "NVIDIA driver 580.159.03, VK_LAYER_NV_present (libnvidia-present.so.580.159.03)",
+    "adapter": "adapters/baselines/nvidia-smooth-motion"
+  },
   "rife-4.26": {
     "title": "RIFE 4.26",
     "kind": "method",
